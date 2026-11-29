@@ -4,12 +4,8 @@ Esta pasta contém os módulos principais do jogo.
 
 ## Arquivos
 
-- `jogo.py`: loop principal, eventos, atualização e renderização.
-- `config.py`: constantes globais (tela, cores, caminhos, FPS).
-- `funcoes.py`: funções auxiliares de regra e lógica.
-- `sprites.py`: carregamento e recorte de spritesheet.
-- `dados.py`: leitura e gravação de dados (recorde/ranking).
-
-## Dica de evolução
-
-Quando o projeto crescer, mantenha módulos pequenos e separados por responsabilidade.
+- `jogo.py`: loop principal, estados de tela, eventos e renderização.
+- `config.py`: constantes globais (tela, cores, caminhos, regras de pontuação e FPS).
+- `funcoes.py`: funções auxiliares de regra, pontuação e lógica pura.
+- `sprites.py`: arquivo base do template inicial (não utilizado nesta versão).
+- `dados.py`: leitura dos casos em `data/casos.txt` e persistência do recorde em `data/recorde.txt`.
