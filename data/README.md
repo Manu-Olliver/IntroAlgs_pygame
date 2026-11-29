@@ -1,13 +1,11 @@
 # Dados
 
-Esta pasta guarda arquivos de persistencia simples em texto.
+Esta pasta guarda a base de casos do jogo e a persistência da maior pontuação em texto.
 
 ## Arquivos
 
-- `recorde.txt`: melhor pontuacao registrada.
-- `ranking.txt`: base para ranking de jogadores (opcional neste template).
-- `README.txt`: arquivo legado; manter por compatibilidade se necessario.
+- `casos.txt`: casos de avaliação das rodadas separados por `|` (`rodada|id|categoria|texto|acao_correta|indicador_afetado|explicacao`).
+- `recorde.txt`: maior pontuação registrada.
+- `ranking.txt`: arquivo opcional do template inicial (não utilizado nesta versão).
 
-## Observacao
 
-Evite versionar dados pessoais reais dos jogadores.
